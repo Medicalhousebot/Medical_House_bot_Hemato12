@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>جزوه هموگلوبینوپاتی‌ها و اختلالات ساختاری هموگلوبین - دکتر علی فراهت</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap');
+
+    :root {
+      --primary:    #1a237e;
+      --secondary:  #283593;
+      --accent1:    #0277bd;
+      --accent2:    #00838f;
+      --accent3:    #6a1b9a;
+      --accent4:    #ad1457;
+      --accent5:    #e65100;
+      --bg:         #f0f4ff;
+      --card:       #ffffff;
+      --text:       #1a1a2e;
+      --muted:      #546e7a;
+      --border:     #c5cae9;
+      --green:      #1b5e20;
+      --greenlight: #e8f5e9;
+      --redlight:   #ffebee;
+      --red:        #b71c1c;
+      --yellowlight:#fff8e1;
+      --yellow:     #f57f17;
+      --bluelight:  #e3f2fd;
+      --blue:       #0d47a1;
+      --purplelight:#f3e5f5;
+      --purple:     #4a148c;
+      --teallight:  #e0f7fa;
+      --teal:       #006064;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      font-size: 15px;
+      padding-bottom: 90px;
+    }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: linear-gradient(135deg, #1a237e 0%, #283593 40%, #0277bd 100%);
+      color: white;
+      text-align: center;
+      padding: 60px 30px 50px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 300px; height: 300px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; right: -60px;
+      width: 250px; height: 250px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .cover h1 {
+      font-size: 2.2em;
+      font-weight: 800;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .cover h2 {
+      font-size: 1.2em;
+      font-weight: 400;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+    .cover .meta {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .cover .meta-item {
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 10px 20px;
+      font-size: 13px;
+    }
+    .cover .meta-item span { display: block; font-weight: 700; font-size: 14px; margin-top: 3px; }
+
+    /* ===== TOC ===== */
+    .toc {
+      background: white;
+      margin: 30px auto;
+      max-width: 960px;
+      border-radius: 16px;
+      padding: 25px 30px;
+      box-shadow: 0 4px 20px rgba(26,35,126,0.08);
+      border-right: 5px solid var(--primary);
+    }
+    .toc h3 {
+      font-size: 1.2em;
+      color: var(--primary);
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toc ol {
+      padding-right: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 20px;
+    }
+    @media(max-width: 640px) { .toc ol { grid-template-columns: 1fr; } }
+    .toc ol li {
+      padding: 3px 0;
+      color: var(--accent1);
+      font-weight: 600;
+      font-size: 13.5px;
+    }
+    .toc ol li a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .toc ol li a:hover { color: var(--primary); text-decoration: underline; }
+
+    /* ===== MAIN WRAPPER ===== */
+    .main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ===== SECTION HEADER ===== */
+    .section-header {
+      border-radius: 14px;
+      padding: 18px 25px;
+      margin: 40px 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      font-size: 1.2em;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      scroll-margin-top: 20px;
+    }
+    .section-header .icon {
+      font-size: 1.4em;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      width: 42px; height: 42px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .sh-blue   { background: linear-gradient(135deg, #1565c0, #0288d1); }
+    .sh-purple { background: linear-gradient(135deg, #6a1b9a, #ab47bc); }
+    .sh-teal   { background: linear-gradient(135deg, #00695c, #26a69a); }
+    .sh-red    { background: linear-gradient(135deg, #b71c1c, #ef5350); }
+    .sh-orange { background: linear-gradient(135deg, #e65100, #ff7043); }
+    .sh-green  { background: linear-gradient(135deg, #1b5e20, #43a047); }
+    .sh-indigo { background: linear-gradient(135deg, #283593, #5c6bc0); }
+    .sh-pink   { background: linear-gradient(135deg, #880e4f, #e91e63); }
+    .sh-brown  { background: linear-gradient(135deg, #4e342e, #8d6e63); }
+    .sh-cyan   { background: linear-gradient(135deg, #006064, #00acc1); }
+
+    /* ===== SUBSECTION ===== */
+    .subsection {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border-top: 3px solid transparent;
+    }
+    .sub-blue   { border-top-color: #1565c0; }
+    .sub-purple { border-top-color: #6a1b9a; }
+    .sub-teal   { border-top-color: #00695c; }
+    .sub-red    { border-top-color: #b71c1c; }
+    .sub-orange { border-top-color: #e65100; }
+    .sub-green  { border-top-color: #1b5e20; }
+    .sub-indigo { border-top-color: #283593; }
+    .sub-pink   { border-top-color: #880e4f; }
+    .sub-brown  { border-top-color: #4e342e; }
+    .sub-cyan   { border-top-color: #006064; }
+
+    .subsection h4 {
+      font-size: 1.05em;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px dashed var(--border);
+      color: var(--secondary);
+    }
+
+    /* ===== INFO BOX ===== */
+    .infobox {
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .infobox .ib-icon { font-size: 1.3em; flex-shrink: 0; margin-top: 1px; }
+    .ib-blue   { background: var(--bluelight);   border-right: 4px solid #1565c0; color: #0d1b5e; }
+    .ib-green  { background: var(--greenlight);  border-right: 4px solid #2e7d32; color: #1b3a1f; }
+    .ib-red    { background: var(--redlight);    border-right: 4px solid #c62828; color: #5c0000; }
+    .ib-yellow { background: var(--yellowlight); border-right: 4px solid #f9a825; color: #4a2c00; }
+    .ib-purple { background: var(--purplelight); border-right: 4px solid #6a1b9a; color: #2d0048; }
+    .ib-teal   { background: var(--teallight);   border-right: 4px solid #006064; color: #003033; }
+
+    /* ===== LIST STYLES FIX FOR SAFARI/MOBILE ===== */
+    .list-styled {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0;
+    }
+    .list-styled li {
+      padding: 6px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 14px;
+      border-bottom: 1px dotted #e8eaf6;
+    }
+    .list-styled li:last-child { border-bottom: none; }
+    .list-styled li::before {
+      content: '◈';
+      color: var(--accent1);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .list-styled.green li::before  { color: #2e7d32; }
+    .list-styled.red li::before    { color: #c62828; }
+    .list-styled.purple li::before { color: #6a1b9a; }
+    .list-styled.teal li::before   { color: #006064; }
+    .list-styled.orange li::before { color: #e65100; }
+
+    .li-content {
+      flex: 1;
+      display: inline;
+      line-height: 1.8;
+      color: var(--text);
+    }
+
+    /* ===== KEY-VALUE ROW FIX FOR SAFARI/MOBILE ===== */
+    .kv-row {
+      padding: 8px 0;
+      font-size: 14px;
+      border-bottom: 1px dotted #e0e4f8;
+      line-height: 1.8;
+    }
+    .kv-row:last-child { border-bottom: none; }
+    .kv-key {
+      font-weight: 700;
+      color: var(--secondary);
+      display: inline;
+      margin-left: 6px;
+    }
+    .kv-value {
+      color: var(--text);
+      display: inline;
+    }
+
+    /* ===== TAGS / PILLS ===== */
+    .tag {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 15px;
+      font-size: 12px;
+      font-weight: 700;
+      margin: 2px 2px;
+    }
+    .tag-blue   { background: #e3f2fd; color: #0d47a1; }
+    .tag-red    { background: #ffebee; color: #b71c1c; }
+    .tag-green  { background: #e8f5e9; color: #1b5e20; }
+    .tag-purple { background: #f3e5f5; color: #4a148c; }
+    .tag-orange { background: #fff3e0; color: #e65100; }
+    .tag-teal   { background: #e0f7fa; color: #006064; }
+    .tag-yellow { background: #fff8e1; color: #f57f17; }
+    .tag-pink   { background: #fce4ec; color: #880e4f; }
+
+    /* ===== TABLE ===== */
+    .table-wrap { overflow-x: auto; margin: 16px 0; border-radius: 10px; border: 1px solid var(--border); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    table thead tr {
+      background: linear-gradient(135deg, #1a237e, #283593);
+      color: white;
+    }
+    table thead th {
+      padding: 12px 14px;
+      text-align: right;
+      font-weight: 700;
+    }
+    table tbody tr:nth-child(even) { background: #f5f7ff; }
+    table tbody tr:hover { background: #e8eaf6; }
+    table tbody td {
+      padding: 11px 14px;
+      border-bottom: 1px solid #e0e4f8;
+      vertical-align: middle;
+    }
+    table tbody tr:last-child td { border-bottom: none; }
+
+    /* ===== GRID 2-COL ===== */
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 14px 0;
+    }
+    @media(max-width:640px){ .grid2 { grid-template-columns: 1fr; } }
+
+    /* ===== MINI CARD ===== */
+    .mini-card {
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+      line-height: 1.8;
+    }
+    .mc-blue   { background: #e8eaf6; border-right: 4px solid #3949ab; color: #0d1b5e; }
+    .mc-green  { background: #e8f5e9; border-right: 4px solid #388e3c; color: #1b3a1f; }
+    .mc-red    { background: #ffebee; border-right: 4px solid #e53935; color: #5c0000; }
+    .mc-purple { background: #f3e5f5; border-right: 4px solid #8e24aa; color: #2d0048; }
+    .mc-orange { background: #fff3e0; border-right: 4px solid #f4511e; color: #4a2c00; }
+    .mc-teal   { background: #e0f7fa; border-right: 4px solid #00838f; color: #003033; }
+    .mc-pink   { background: #fce4ec; border-right: 4px solid #ad1457; color: #4a0022; }
+    .mc-brown  { background: #efebe9; border-right: 4px solid #4e342e; color: #271c19; }
+    .mini-card h5 { font-weight: 700; margin-bottom: 8px; font-size: 14px; }
+
+    /* ===== HIGHLIGHT TEXT ===== */
+    strong.em  { color: #b71c1c; font-weight: 700; }
+    strong.em2 { color: #1565c0; font-weight: 700; }
+    strong.em3 { color: #2e7d32; font-weight: 700; }
+    strong.em4 { color: #6a1b9a; font-weight: 700; }
+
+    /* ===== FORMULA BADGE ===== */
+    .formula-tag {
+      font-family: 'Vazirmatn', sans-serif;
+      direction: ltr;
+      display: inline-block;
+      background: rgba(26, 35, 126, 0.08);
+      color: #1a237e;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+      margin-top: 60px;
+    }
+
+    /* ===== سیستم تعاملی یادداشت‌های درون‌متنی مینیاتوری ===== */
+    .note-marker {
+      background-color: #ffd54f !important;
+      border: 1px solid #ffb300 !important;
+      color: #000 !important;
+      border-radius: 4px !important;
+      cursor: pointer !important;
+      padding: 1px 4px !important;
+      margin: 0 3px !important;
+      font-size: 11px !important;
+      user-select: none !important;
+      display: inline-block !important;
+      vertical-align: middle !important;
+      font-weight: bold !important;
+      position: relative;
+      animation: notePulse 2s infinite;
+    }
+    @keyframes notePulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    .note-tooltip {
+      display: none;
+      position: absolute;
+      bottom: 125%;
+      right: 0;
+      background: #37474f;
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      min-width: 180px;
+      max-width: 250px;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      white-space: normal;
+      line-height: 1.5;
+      font-weight: normal;
+      text-align: right;
+    }
+    .note-marker:hover .note-tooltip, .note-marker:active .note-tooltip {
+      display: block !important;
+    }
+
+    /* ===== ساختار پنجره مودال مدیریت یادداشت‌ها ===== */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(26, 35, 126, 0.5);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 10000;
+      direction: rtl;
+    }
+    .modal-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      border-top: 5px solid var(--primary);
+    }
+    .modal-card h4 {
+      margin-bottom: 14px;
+      color: var(--primary);
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .modal-textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      resize: none;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 13px;
+    }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-danger { background: var(--red); color: white; }
+    .btn-secondary { background: #eceff1; color: #37474f; }
+
+    /* ===== نوار ابزار تعاملی انتهای صفحه ===== */
+    #highlight-panel {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+      border-radius: 50px;
+      padding: 10px 20px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 2px solid var(--primary);
+      direction: rtl;
+      width: max-content;
+      max-width: 95%;
+    }
+    #highlight-panel span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .hl-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .hl-btn:hover { transform: scale(1.15); }
+    .hl-btn-yellow { background-color: #fff59d; }
+    .hl-btn-green  { background-color: #c8e6c9; }
+    .hl-btn-blue   { background-color: #bbdefb; }
+    .hl-btn-pink   { background-color: #f8bbd0; }
+    .panel-action-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .panel-action-btn-red { background: var(--red); }
+  </style>
+</head>
+<body>
+
+<!-- COVER SECTION -->
+<div class="cover">
+  <div class="badge">درس هماتولوژی و خون‌شناسی بالینی</div>
+  <h1>هموگلوبینوپاتی‌ها و اختلالات هموگلوبین</h1>
+  <div class="meta">
+    <div class="meta-item">استاد مربوطه: <span>دکتر علی فراهت</span></div>
+    <div class="meta-item">تنظیم و ویراستاری: <span>احمدرضا عبداللهی پور</span></div>
+    <div class="meta-item">برای دریافت فایل های بیشتر به بات تلگرامی مراجعه کنید
+                        
+<a href="https://t.me/Medical_house_bot" target="_blank" style="
+    display: inline-block;
+    padding: 5px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;">
+    🤖 شروع گفتگو با بات
+</a></div>
+  </div>
+</div>
+
+<!-- TOC SECTION -->
+<div class="toc">
+  <h3>📋 فهرست مطالب آموزشی جزوه</h3>
+  <ol>
+    <li><a href="#sec1">۱. مقدمه، ساختار انواع هموگلوبین و منحنی تفکیک اکسیژن</a></li>
+    <li><a href="#sec2">۲. طبقه‌بندی کلی، اپیدمولوژی و روش‌های تشخیص هموگلوبینوپاتی‌ها</a></li>
+    <li><a href="#sec3">۳. سندروم‌های بتا-تالاسمی (مینور، اینترمدیا و ماژور)</a></li>
+    <li><a href="#sec4">۴. آنمی داسی شکل (Sickle Cell) - پاتوژنز و فیزیوپاتولوژی</a></li>
+    <li><a href="#sec5">۵. اشکال ژنتیکی و عوارض بالینی آنمی داسی شکل</a></li>
+    <li><a href="#sec6">۶. مدیریت درمانی و اقدامات حمایتی در آنمی داسی شکل</a></li>
+    <li><a href="#sec7">۷. هموگلوبین‌های ناپایدار و اختلالات تمایل اکسیژنی (Kansas & Yakima)</a></li>
+    <li><a href="#sec8">۸. مت‌هموگلوبینمی (Methemoglobinemia) ارثی و اکتسابی</a></li>
+    <li><a href="#sec9">۹. سندروم‌های آلفا-تالاسمی و واریانت‌های خاص (Hb Lepore & Hb E)</a></li>
+    <li><a href="#sec10">۱۰. HPFH، هموگلوبینوپاتی‌های اکتسابی و پایش بار اضافی آهن (Hemosiderosis)</a></li>
+  </ol>
+</div>
+
+<div class="main">
+
+  <!-- SECTION 1 -->
+  <div id="sec1" class="section-header sh-blue">
+    <div class="icon">🩸</div>
+    <div>۱. مقدمه، ساختار انواع هموگلوبین و منحنی تفکیک اکسیژن</div>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h4>الف) ساختار و انواع طبیعی هموگلوبین</h4>
+    <p>هموگلوبین‌ها تترامرهایی از جنس زنجیره‌های پلی‌پپتیدی گلوبین هستند که در دوران‌های مختلف رشد (جنینی، نوزادی و بزرگسالی) سنتز می‌شوند:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نوع هموگلوبین</th>
+            <th>ساختار زنجیره‌ای</th>
+            <th>توضیحات و نقش بالینی</th>
+            <th>درصد طبیعی در بزرگسالان</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>HbA (Adult)</strong></td>
+            <td><span class="formula-tag">α<sub>2</sub>β<sub>2</sub></span></td>
+            <td>مهم‌ترین و اصلی‌ترین هموگلوبین دوران بزرگسالی است.</td>
+            <td>۹۵٪ تا ۹۷٪</td>
+          </tr>
+          <tr>
+            <td><strong>HbF (Fetal)</strong></td>
+            <td><span class="formula-tag">α<sub>2</sub>γ<sub>2</sub></span></td>
+            <td>هموگلوبین اصلی دوران جنینی است. تمایل اتصالی بالایی به اکسیژن دارد.</td>
+            <td>۰٪ تا ۱٪</td>
+          </tr>
+          <tr>
+            <td><strong>HbA<sub>2</sub></strong></td>
+            <td><span class="formula-tag">α<sub>2</sub>δ<sub>2</sub></span></td>
+            <td>هموگلوبین فرعی بزرگسالی؛ شاخص بسیار مهم در تشخیص بتا-تالاسمی مینور.</td>
+            <td>کمتر از ۳.۵٪</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="infobox ib-blue">
+      <span class="ib-icon">📅</span>
+      <div>
+        <strong>کرونولوژی تولید گلبول قرمز و هموگلوبین در جنین:</strong><br/>
+        • <strong>هفته ۶ جنینی:</strong> آغاز تولید گلبول‌های قرمز (RBC) در کبد و کیسه زرده.<br/>
+        • <strong>هفته ۱۰ الی ۱۱ جنینی:</strong> برجسته شدن و اوج سنتز هموگلوبین جنینی (<span class="tag tag-purple">HbF</span> بصورت α<sub>2</sub>γ<sub>2</sub>).<br/>
+        • <strong>هفته ۳۸ بارداری (هنگام تولد):</strong> ظهور و غلبه هموگلوبین اصلی بزرگسالی (<span class="tag tag-blue">HbA</span> بصورت α<sub>2</sub>β<sub>2</sub>).
+      </div>
+    </div>
+
+    <h4 style="margin-top: 20px;">ب) منحنی اشباع اکسیژن هموگلوبین (Oxygen Saturation Curve) و اثر بور</h4>
+    <p>نقش اصلی Hb انتقال اکسیژن از ریه به بافت‌هاست. منحنی تفکیک اکسیژن-هموگلوبین سیگموئیدی است. شرایط متابولیک و افت فشار اکسیژن بافتی (PO<sub>2</sub>) سبب آزاد شدن سریع اکسیژن از تترامر هموگلوبین می‌گردد.</p>
+
+    <div class="grid2">
+      <div class="mini-card mc-orange">
+        <h5>🔥 شیفت منحنی به سمت راست (کاهش افینیتی به O<sub>2</sub>)</h5>
+        <ul class="list-styled orange">
+          <li><span class="li-content">افزایش غلظت <strong>2,3-Bisphosphoglycerate (2,3-BPG)</strong></span></li>
+          <li><span class="li-content">افزایش دمای بدن (↑T)</span></li>
+          <li><span class="li-content">کاهش pH بافتی (اسیدیته/افزایش H<sup>+</sup>)</span></li>
+          <li><span class="li-content">افزایش فشار دی‌اکسید کربن (↑PCO<sub>2</sub>)</span></li>
+        </ul>
+        <p style="font-size:12px; margin-top:6px; color:#e65100;"><strong>نتیجه:</strong> تسهیل رهاسازی اکسیژن به بافت‌های در حال فعالیت متابولیک.</p>
+      </div>
+
+      <div class="mini-card mc-blue">
+        <h5>❄️ شیفت منحنی به سمت چپ (افزایش افینیتی به O<sub>2</sub>)</h5>
+        <ul class="list-styled blue">
+          <li><span class="li-content">کاهش غلظت 2,3-BPG</span></li>
+          <li><span class="li-content">کاهش دمای بدن (↓T)</span></li>
+          <li><span class="li-content">افزایش pH (آلکالوز/کاهش اسیدیته)</span></li>
+          <li><span class="li-content">کاهش غلظت دی‌اکسید کربن (↓PCO<sub>2</sub>)</span></li>
+        </ul>
+        <p style="font-size:12px; margin-top:6px; color:#0d47a1;"><strong>نتیجه:</strong> اتصال محکم‌تر اکسیژن به هموگلوبین و عدم رهاسازی آسان به بافت‌ها.</p>
+      </div>
+    </div>
+
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">🧪</span>
+      <div>
+        <strong>اثر بور (Bohr Effect):</strong> تمایل هموگلوبین برای اتصال به اکسیژن با اسیدیته (H<sup>+</sup>) و غلظت دی‌اکسید کربن (CO<sub>2</sub>) رابطه معکوس دارد. در بافت‌های فعال متابولیک که CO<sub>2</sub> و اسید بیشتری تولید می‌شود، تمایل Hb به اکسیژن کاهش یافته و اکسیژن رها می‌گردد.
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2 -->
+  <div id="sec2" class="section-header sh-purple">
+    <div class="icon">🔍</div>
+    <div>۲. طبقه‌بندی کلی، اپیدمولوژی و روش‌های تشخیص هموگلوبینوپاتی‌ها</div>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h4>الف) ۵ کلاس اصلی اختلالات هموگلوبین (Hemoglobinopathies Classification)</h4>
+    <div class="kv-row"><div class="kv-key">۱. Structural Hemoglobinopathy:</div><div class="kv-value">اختلالات ساختاری ناشی از جهش اسیدآمینه‌ای (مانند آنمی داسی شکل / Sickle Cell Anemia).</div></div>
+    <div class="kv-row"><div class="kv-key">۲. Thalassemia Syndromes:</div><div class="kv-value">سندروم‌های تالاسمی ناشی از نقص در سنتز زنجیره‌های گلوبین (کاهش یا عدم تولید mRNA).</div></div>
+    <div class="kv-row"><div class="kv-key">۳. Thalassemia Hb Variants:</div><div class="kv-value">واریانت‌های هموگلوبینی همراه با ویژگی‌های تالاسمیک (مانند HbE و Hb Lepore).</div></div>
+    <div class="kv-row"><div class="kv-key">۴. HPFH:</div><div class="kv-value">تداوم ارثی هموگلوبین جنینی (Hereditary Persistence of Fetal Hemoglobin).</div></div>
+    <div class="kv-row"><div class="kv-key">۵. Acquired Hemoglobinopathy:</div><div class="kv-value">هموگلوبینوپاتی‌های اکتسابی مانند مت‌هموگلوبینمی دارویی، کاربوکسی‌هموگلوبین و تغییرات در لوکمی/MDS.</div></div>
+
+    <h4 style="margin-top: 25px;">ب) اپیدمیولوژی و مزیت تکاملی</h4>
+    <ul class="list-styled purple">
+      <li><span class="li-content">تالاسمی‌ها شایع‌ترین اختلال ژنتیکی monogenic در جهان هستند (حدود <strong>۲۰۰ میلیون نفر</strong> مبتلا در سراسر جهان).</span></li>
+      <li><span class="li-content"><strong>رابطه با مالاریا:</strong> مبتلایان به تالاسمی و داسی شکل در برابر انگل کشنده <em>Plasmodium falciparum</em> مقاومت نسبی دارند، اما مستعد عفونت غیرکشنده <em>Plasmodium vivax</em> هستند.</span></li>
+      <li><span class="li-content"><strong>شیوع داسی شکل:</strong> فرم هتروزیگوت (Trait) در <strong>۸٪ از آمریکایی‌های آفریقایی‌تبار</strong> وجود دارد و فرم هموزیگوت در ۱ نفر از هر ۴۰۰ نوزاد این نژاد دیده می‌شود.</span></li>
+    </ul>
+
+    <h4 style="margin-top: 25px;">ج) روش‌های تشخیصی (Detection)</h4>
+    <p>بهترین راه تشخیصی اولیه، سنجش سطح الکتروفورز هموگلوبین و اندازه‌گیری دقیق مقادیر HbA, HbA2, HbF است.</p>
+
+    <div class="infobox ib-teal">
+      <span class="ib-icon">💡</span>
+      <div>
+        <strong>روش استاندارد طلایی (Gold Standard):</strong> امروزه روش <strong>HPLC (High-Performance Liquid Chromatography)</strong> دقیق‌ترین روش برای تعیین مقادیر انواع هموگلوبین است و تا حد زیادی جایگزین الکتروفورز سنتی شده است.<br/>
+        <em>نکته تشخیصی مهم:</em> الکتروفورز در <strong>آلفا-تالاسمی (حتی انواع شدید) کاملاً نرمال است</strong> و ارزش تشخیصی ندارد؛ برای افتراق آلفا-تالاسمی باید بررسی ژنتیکی (DNA Analysis / Genotyping) انجام گیرد.
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 3 -->
+  <div id="sec3" class="section-header sh-teal">
+    <div class="icon">🧪</div>
+    <div>۳. سندروم‌های بتا-تالاسمی (بتا تالاسمی مینور، اینترمدیا و ماژور)</div>
+  </div>
+
+  <div class="subsection sub-teal">
+    <p>در بتا-تالاسمی جهش در ژن بتا-گلوبین روی کروموزوم ۱۱ سبب کاهش (β<sup>+</sup>) یا عدم تولید (β<sup>0</sup>) زنجیره بتا می‌شود. بر اساس شدت بالینی و آزمایشگاهی به ۳ دسته تقسیم می‌گردد:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نوع بتا-تالاسمی</th>
+            <th>هموگلوبین A (HbA)</th>
+            <th>هموگلوبین A<sub>2</sub> (HbA<sub>2</sub>)</th>
+            <th>هموگلوبین F (HbF)</th>
+            <th>نمای بالینی و ویژگی‌های کلیدی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>بتا-تالاسمی مینور (Trait)</strong></td>
+            <td>۹۰٪ تا ۹۲٪</td>
+            <td><strong class="em2">بالای ۳.۵٪</strong></td>
+            <td>۱٪ تا ۲٪ (نرمال)</td>
+            <td>بدون علامت بالینی؛ کشف اتفاقی آنمی میکروسیتیک خفیف در CBC آقایان یا دوران بارداری خانم‌ها.</td>
+          </tr>
+          <tr>
+            <td><strong>بتا-تالاسمی اینترمدیا</strong></td>
+            <td>۷۰٪ تا ۸۰٪</td>
+            <td>بالای ۳.۵٪</td>
+            <td>۱۰٪ تا ۲۰٪</td>
+            <td>علائم شبیه ماژور ولی خفیف‌تر؛ نیاز به تزریق خون دیرتر (از ۶-۷ سالگی) شروع می‌شود. معمولاً در ابتدا اسپلنومگالی ندارند.</td>
+          </tr>
+          <tr>
+            <td><strong>بتا-تالاسمی ماژور (Cooley Anemia)</strong></td>
+            <td>۱۰٪ تا ۲۰٪ (یا ۰٪)</td>
+            <td>۳.۵٪ تا ۵٪</td>
+            <td><strong class="em">۸۰٪ تا ۹۰٪</strong></td>
+            <td>وجه تمایز اصلی: <strong>افزایش چشمگیر HbF</strong>. شروع علائم کم‌خونی و اختلال رشد از ۶ ماهگی تا ۱ سالگی. نیاز به تزریق خون مکرر و منظم.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid2">
+      <div class="mini-card mc-teal">
+        <h5>🔍 افتراق تشخیصی بتا-تالاسمی مینور از آنمی فقر آهن (IDA)</h5>
+        <p>در هر دو حالت، آنمی میکروسیتیک هیپوکروم وجود دارد. راه افتراق اصلی:</p>
+        <ul class="list-styled teal">
+          <li><span class="li-content">اگر <strong>HbA<sub>2</sub> &gt; 3.5%</strong> باشد ➔ به نفع <strong>بتا-تالاسمی مینور</strong>.</span></li>
+          <li><span class="li-content">اگر <strong>HbA<sub>2</sub> کاهش یافته</strong> باشد ➔ به نفع <strong>آنمی فقر آهن</strong>.</span></li>
+        </ul>
+      </div>
+
+      <div class="mini-card mc-purple">
+        <h5>⚠️ شک بالینی به تالاسمی مینور با HbA<sub>2</sub> زیر ۳.۵٪</h5>
+        <p>اگر بیمار همزمان دچار فقر آهن شدید و بتا-تالاسمی مینور باشد، فقر آهن می‌تواند مانع از بالا رفتن HbA<sub>2</sub> شود.</p>
+        <p style="font-size:12.5px; color:var(--purple); font-weight:bold; margin-top:5px;">
+          <strong>اقدام تشخیصی:</strong> ابتدا بیمار به مدت ۱ تا ۲ ماه تحت درمان با فروس سولفات قرار می‌گیرد. پس از اصلاح ذخایر آهن، مجدداً الکتروفورز انجام می‌شود؛ اگر HbA<sub>2</sub> بالای ۳.۵٪ رفت، هر دو بیماری همزمان وجود داشته‌اند.
+        </p>
+      </div>
+    </div>
+
+    <div class="infobox ib-red">
+      <span class="ib-icon">💀</span>
+      <div>
+        <strong>پاتوژنز بتا-تالاسمی ماژور و تغییر چهره موش خرمایی (Chipmunk Facies):</strong><br/>
+        به دلیل عدم تولید زنجیره بتا، تجمع و رسوب غیرمتعادل زنجیره‌های آلفا آزاد رخ می‌دهد که منجر به همولیز شدید درون مغز استخوان (Ineffective Erythropoiesis) می‌شود. اگر تزریق خون کافی انجام نشود، بدن برای جبران دچار <strong>هایپرپلازی شدید جبرانی اریتروئید</strong> و <strong>خونسازی خارج مغز استخوان (Extramedullary Hematopoiesis)</strong> در کبد، طحال و استخوان‌های پهن می‌شود.<br/>
+        <em>نتیجه:</em> برجستگی استخوان پیشانی (Frontal Bossing)، برجستگی فک فوقانی (Maxillary Hypertrophy) و فک تحتانی کوچک که ظاهری شبیه به <strong>موش خرمایی</strong> ایجاد می‌کند.
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 4 -->
+  <div id="sec4" class="section-header sh-red">
+    <div class="icon">🩸</div>
+    <div>۴. آنمی داسی شکل (Sickle Cell Anemia) - پاتوژنز و فیزیوپاتولوژی</div>
+  </div>
+
+  <div class="subsection sub-red">
+    <h4>الف) اتیولوژی و جهش ژنتیکی</h4>
+    <p>آنمی داسی شکل ناشی از جهش نقطه‌ای در زنجیره بتا-گلوبین است که در آن اسید آمینه شماره ۶ از <strong>گلوتامیک اسید (باردار اسیدی)</strong> به <strong>والین (هیدروفوب)</strong> تغییر می‌یابد (<span class="formula-tag">β<sup>6 Glu→Val</sup></span>).</p>
+
+    <h4 style="margin-top: 20px;">ب) زنجیره وقایع سلولی و پاتوژنز داسی شدن</h4>
+    <div class="mini-card mc-red" style="margin-bottom: 15px;">
+      <p>افت فشار اکسیژن بافتی (PO<sub>2</sub>) ➔ داکسیژنه شدن HbS ➔ تغییر شکل فضایی و پلیمرزه شدن HbS ➔ تشکیل شبکه‌های ژلاتینی و فیبروزی درون سلول ➔ سفت شدن غشا RBC و افزایش ویسکوزیته ➔ دهیدراته شدن سلول (به علت <strong>خروج پتاسیم K<sup>+</sup> و ورود کلسیم Ca<sup>2+</sup></strong>) ➔ تغییر شکل گلبول قرمز به فرم هلالی/داسی (Sickle Cell).</p>
+    </div>
+
+    <div class="grid2">
+      <div class="mini-card mc-orange">
+        <h5>۱. کاهش عمر RBC و آنمی همولیتیک</h5>
+        <p>تخریب زودرس گلبول‌های قرمز داسی‌شکل سخت توسط طحال منجر به عوارض زیر می‌شود:</p>
+        <ul class="list-styled orange">
+          <li><span class="li-content">آنمی مزمن و زردی (Jaundice)</span></li>
+          <li><span class="li-content">زخم‌های مزمن و مقاوم در پاها (Leg Ulcers)</span></li>
+          <li><span class="li-content">سنگ‌های صفراوی پیگمانته (Bilirubin Gallstones)</span></li>
+          <li><span class="li-content">حضور NRBC (گلبول قرمز هسته‌دار) در اسمیر خون محیطی</span></li>
+        </ul>
+      </div>
+
+      <div class="mini-card mc-red">
+        <h5>۲. گیر افتادن عروقی و میکرواینفارکشن</h5>
+        <p>چسبندگی سلول‌های داسی به آندوتلیوم و انسداد مویرگ‌ها (Vaso-occlusion) باعث:</p>
+        <ul class="list-styled red">
+          <li><span class="li-content">بحران‌های دردناک شدید ایسکمیک (Painful Crises)</span></li>
+          <li><span class="li-content">اختلال عملکرد ارگان‌ها و هایپوکسی بافتی</span></li>
+          <li><span class="li-content">آتواسپلنکتومی (Autosplenectomy) طحال</span></li>
+          <li><span class="li-content">سکته‌های مغزی (CVA) و سندرم حاد قفسه سینه</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <h4 style="margin-top: 20px;">ج) تست‌های تشخیصی آنمی داسی شکل</h4>
+    <div class="kv-row"><div class="kv-key">۱. Sickle Solubility Test:</div><div class="kv-value">تست حل‌پذیری یا سنجش افینیتی اکسیژن (بررسی رسوب HbS در محیط دهیدراته).</div></div>
+    <div class="kv-row"><div class="kv-key">۲. تست سنجش P<sub>50</sub>:</div><div class="kv-value">شناسایی هموگلوبین‌های ناپایدار و تغییرات افینیتی اکسیژن.</div></div>
+    <div class="kv-row"><div class="kv-key">۳. الکتروفورز و HPLC:</div><div class="kv-value">روش قطعی جهت تعیین درصد HbS, HbA, HbF.</div></div>
+    <div class="kv-row"><div class="kv-key">۴. بررسی اسمیر خون محیطی:</div><div class="kv-value">مشاهده مورفولوژی تیپیک سلول‌های داسی شکل و Howell-Jolly bodies.</div></div>
+  </div>
+
+  <!-- SECTION 5 -->
+  <div id="sec5" class="section-header sh-orange">
+    <div class="icon">⚡</div>
+    <div>۵. اشکال ژنتیکی و عوارض بالینی آنمی داسی شکل</div>
+  </div>
+
+  <div class="subsection sub-orange">
+    <h4>الف) انواع هموگلوبینوپاتی‌های داسی شکل (بر اساس جدول مرجع)</h4>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نوع ژنوتایپ</th>
+            <th>ترکیب زنجیره‌ها</th>
+            <th>نسبت هموگلوبین‌ها در الکتروفورز</th>
+            <th>علائم بالینی اصلی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Sickle Cell Trait</strong></td>
+            <td><span class="formula-tag">αα ββ<sup>S</sup></span></td>
+            <td>HbS: 40% | HbA: 60%<br/>HbS/HbA = 40/60</td>
+            <td><strong class="em3">کاملاً بدون علامت؛ مهم‌ترین تظاهر: هماچوری بدون درد (Painless Hematuria).</strong> MCV و Hb نرمال.</td>
+          </tr>
+          <tr>
+            <td><strong>Sickle Cell Anemia (SS)</strong></td>
+            <td><span class="formula-tag">αα β<sup>S</sup>β<sup>S</sup></span></td>
+            <td>HbS: 100% | HbF: 2-25%<br/>HbA: 0%</td>
+            <td>آنمی شدید (Hb 7-10)، MCV نرمال (80-100)، بحران‌های دردناک شدید ایسکمیک و عوارض ارگانی.</td>
+          </tr>
+          <tr>
+            <td><strong>S/β<sup>0</sup> Thalassemia</strong></td>
+            <td><span class="formula-tag">αα β<sup>0</sup>β<sup>S</sup></span></td>
+            <td>HbS: 100% | HbF: 1-10%<br/>HbA: 0%</td>
+            <td>علائم بسیار شدید شبیه آنمی داسی شکل هموزیگوت؛ MCV پایین (60-80).</td>
+          </tr>
+          <tr>
+            <td><strong>S/β<sup>+</sup> Thalassemia</strong></td>
+            <td><span class="formula-tag">αα β<sup>+</sup>β<sup>S</sup></span></td>
+            <td>HbS: 60% | HbA: 40%<br/>HbS/HbA = 60/40</td>
+            <td>علائم خفیف‌تر از نوع بتاصفر؛ MCV پایین (70-80).</td>
+          </tr>
+          <tr>
+            <td><strong>Hemoglobin SC</strong></td>
+            <td><span class="formula-tag">αα β<sup>S</sup>β<sup>C</sup></span></td>
+            <td>HbS: 50% | HbC: 50%</td>
+            <td>آنمی همولیتیک خفیف‌تر، هماچوری بدون درد، شانس بالا برای رتینوپاتی و نکروز آسپتیک استخوان.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">✈️</span>
+      <div>
+        <strong>نکته بالینی بسیار مهم در Sickle Cell Trait:</strong> فرد مبتلا به صفت داسی شکل (Trait) در شرایط عادی هیچ علامتی ندارد و MCV نرمال دارد، اما قرارگیری در شرایط کمبود شدید اکسیژن (مانند پرواز با هواپیمای فاقد سیستم تنظیم فشار، صعود به ارتفاعات بالا یا بیهوشی عمومی سنگین) می‌تواند باعث انسداد عروقی، ایسکمی و حتی کوری ناگهانی گردد.
+      </div>
+    </div>
+
+    <h4 style="margin-top: 25px;">ب) عوارض ارگانی حاد و مزمن آنمی داسی شکل</h4>
+
+    <div class="grid2">
+      <div class="mini-card mc-red">
+        <h5>💥 بحران جداسازی طحال (Splenic Sequestration)</h5>
+        <p>انسداد حاد وریدی طحال توسط سلول‌های داسی. خون درون طحال به شدت به دام می‌افتد.</p>
+        <p><strong>تظاهرات:</strong> بزرگی حاد و دردناک طحال، دل‌درد شدید، آنمی برق‌آسا و شوک هایپوولمیک.</p>
+        <p><strong>درمان:</strong> تزریق فوری خون و انجام اسپلنکتومی اورژانس.</p>
+      </div>
+
+      <div class="mini-card mc-purple">
+        <h5>🛡️ آتواسپلنکتومی (Autosplenectomy)</h5>
+        <p>به علت میکرواینفارکشن‌های مکرر طحال در طی ۱۸ تا ۳۶ ماهگی، طحال کوچک و فیبروزه شده و کارکرد خود را از دست می‌دهد.</p>
+        <p><strong>پیامد:</strong> استعدادیابی شدید به عفونت‌های باکتری‌های کپسول‌دار به ویژه <strong>پنوموكوك (Streptococcus pneumoniae)</strong>.</p>
+      </div>
+
+      <div class="mini-card mc-blue">
+        <h5>🧠 حوادث عروق مغزی (CVA / Stroke)</h5>
+        <p>ایسکمیک در کودکان و هموراژیک در بزرگسالان بروز می‌کند.</p>
+        <p><strong>پایش و پیشگیری:</strong> سنجش جریان خون کاروتید با داپلر سالیانه. در صورت سابقه CVA یا سونوگرافی غیرطبیعی ➔ <strong>تزریق تعویضی خون (Exchange Transfusion) منظم به مدت حداقل ۳ تا ۵ سال</strong> جهت کاهش ریسک Stroke مجدد.</p>
+      </div>
+
+      <div class="mini-card mc-teal">
+        <h5>🫁 سندروم حاد قفسه سینه (Acute Chest Syndrome - ACS)</h5>
+        <p>اورژانس شایع و بسیار خطرناک شبیه به ARDS، پنومونی یا آمبولی ریه.</p>
+        <p><strong>علائم:</strong> درد قفسه سینه، تب، تنگی نفس، تاکپنه، افت O<sub>2</sub> Saturation و اینفیلتراسیون در CXR.</p>
+        <p><strong>درمان:</strong> آنتی‌بیوتیک وسیع‌الطیف، اکسیژن‌تراپی، تزریق خون؛ در موارد شدید و عدم پاسخ ➔ <strong>Exchange Transfusion اورژانس و استنشاق گاز NO</strong>.</p>
+      </div>
+
+      <div class="mini-card mc-orange">
+        <h5>🦴 عوارض استخوانی و مفصلی</h5>
+        <p>• <strong>Hand-Foot Syndrome (Dactylitis):</strong> تورم و درد شدید انگشتان دست و پا در کودکان زیر ۵ سال به علت انسداد مویرگ‌ها.<br/>
+        • <strong>Aseptic Necrosis / AVN:</strong> نکروز آواسکولار سر فمور و بازو ➔ درد شدید لگن ➔ نیاز به آرتروپلاستی و مفصل مصنوعی.<br/>
+        • <strong>استئومیلیت:</strong> شیوع بالای عفونت استخوانی با جرم <strong>سالپونلا (Salmonella)</strong>.</p>
+      </div>
+
+      <div class="mini-card mc-green">
+        <h5>🍆 پریاپیسم (Priapism) و عوارض کلیوی</h5>
+        <p>• <strong>پریاپیسم:</strong> نعوظ دردناک و طولانی‌مدت در آقایان؛ یکی از اندیکاسیون‌های قطعیت‌یافته تعویض خون.<br/>
+        • <strong>Isosthenuria:</strong> ناتوانی کلیه در تغلیظ ادرار به علت نکروز پاپیلاری کلیه ➔ ادرار رقیق و شب‌اداری.<br/>
+        • <strong>رتینوپاتی:</strong> انسداد وریدهای شبکیه، نئواسکولاریزاسیون و Detachment شبکیه.</p>
+      </div>
+    </div>
+
+    <div class="infobox ib-red">
+      <span class="ib-icon">🚨</span>
+      <div>
+        <strong>فاکتورهای کاهش‌دهنده بقا (Survival) و افزایش مرگ‌ومیر در داسی شکل:</strong><br/>
+        ۱. نوتروفیلی مزمن (Chronic Neutrophilia)<br/>
+        ۲. سابقه سندروم دست و پا (Dactylitis) یا بحران جداسازی طحال در اوایل زندگی<br/>
+        ۳. اپیزودهای ثانویه Acute Chest Syndrome<br/>
+        ۴. بحران‌های دردناک شدید که منجر به <strong>حداقل ۳ بار بستری در بیمارستان در طول یک سال</strong> شوند.
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 6 -->
+  <div id="sec6" class="section-header sh-green">
+    <div class="icon">💊</div>
+    <div>۶. مدیریت درمانی و اقدامات حمایتی در آنمی داسی شکل</div>
+  </div>
+
+  <div class="subsection sub-green">
+    <h4>الف) درمان‌های اصلی و الگوریتم‌های دارویی</h4>
+
+    <div class="grid2">
+      <div class="mini-card mc-green">
+        <h5>🌿 هیدروکسی اوره (Hydroxyurea) - اصلی‌ترین درمان دارویی</h5>
+        <p><strong>مکانیسم:</strong> افزایش سطح هموگلوبین جنینی (<span class="tag tag-purple">HbF</span>)، کاهش تعداد رتیکولوسیت‌ها و سرکوب گرانولوسیت‌ها.</p>
+        <p><strong>دوز مصرفی:</strong> کپسول‌های ۵۰۰ میلی‌گرمی؛ با دوز <strong>10 to 30 mg/kg/day</strong> تجویز می‌شود.</p>
+        <p><strong>هدف پایش:</strong> نگه‌داشتن سطح گلبول‌های سفید در حد <strong>5000 to 8000 /µL</strong>.</p>
+      </div>
+
+      <div class="mini-card mc-blue">
+        <h5>🩸 تزریق خون و تعویض خون (Exchange Transfusion)</h5>
+        <p><strong>اهداف:</strong> سرکوب رتیکولوسیتوز، کاهش درصد HbS به زیر ۳۰٪ و مهار تولید HbS.</p>
+        <p><strong>اندیکاسیون‌های تعویض خون:</strong><br/>
+        ۱. سابقه یا خطر بالای سکته مغزی (CVA)<br/>
+        ۲. سندروم حاد قفسه سینه شدید (ACS)<br/>
+        ۳. پریاپیسم مقاوم به درمان<br/>
+        ۴. دردهای شدید کبدی/صفراوی همراه با بیلی‌روبین بالا (مثلاً بیلی‌روبین ۱۵ که به درمان دارویی پاسخ نداده است).</p>
+      </div>
+    </div>
+
+    <h4 style="margin-top: 20px;">ب) درمان قطعی (Curative Treatment)</h4>
+    <p><strong>پیوند مغز استخوان (Bone Marrow Transplantation - BMT):</strong> بهترین و تنها راه درمان قطعی آنمی داسی شکل است؛ به ویژه در کودکان و با دهنده خویشاوند کامل سازگار (<span class="tag tag-green">Full Match Sibling</span>).</p>
+
+    <h4 style="margin-top: 20px;">ج) اقدامات حمایتی و کنترل بحران درد (Pain Management)</h4>
+    <ul class="list-styled green">
+      <li><span class="li-content"><strong>تسکین درد:</strong> استفاده از پمپ مورفین یا تزریق کتورولاک (Ketorolac). برطرف کردن عوامل زمینه‌ای (مانند درمان عفونت).</span></li>
+      <li><span class="li-content"><strong>اکسیژن‌تراپی:</strong> جهت حفظ اشباع اکسیژن شریانی بالای ۹۰٪.</span></li>
+      <li><span class="li-content"><strong>استنشاق گاز نیتریک اکسید (Inhaled NO):</strong> برای کاهش موقت درد و مهار انقباض عروق ریوی تحت نظر متخصص بیهوشی.</span></li>
+      <li><span class="li-content"><strong>داروهای Azacitidine و Decitabine:</strong> افزایش سطح HbF (عمدتاً در بیماران MDS/AML استفاده می‌شود و به علت دسترسی محدود خط اول داسی نیستند).</span></li>
+    </ul>
+  </div>
+
+  <!-- SECTION 7 -->
+  <div id="sec7" class="section-header sh-indigo">
+    <div class="icon">🧬</div>
+    <div>۷. هموگلوبین‌های ناپایدار و اختلالات تمایل اکسیژنی (Kansas & Yakima)</div>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <p>جهش در اسیدهای آمینه گلوبین می‌تواند تمایل ترکیبی هموگلوبین به اکسیژن را برهم زده یا سبب ناپایداری ساختار Hb گردد:</p>
+
+    <div class="grid2">
+      <div class="mini-card mc-blue">
+        <h5>۱. هموگلوبین کانزاس (Hb Kansas) - تمایل پایین به اکسیژن</h5>
+        <ul class="list-styled blue">
+          <li><span class="li-content"><strong>مکانیسم:</strong> اکسیژن به راحتی در بافت رها می‌شود؛ بنابراین بافت‌ها دچار هایپوکسی نمی‌شوند.</span></li>
+          <li><span class="li-content"><strong>تست P<sub>50</sub>:</strong> به شدت <strong class="em2">افزایش</strong> می‌یابد (P<sub>50</sub> &gt; 50 mmHg).</span></li>
+          <li><span class="li-content"><strong>تظاهرات بالینی:</strong> بیمار با <strong>سیانوز</strong> مراجعه می‌کند (به علت غلظت بالای Hb داکسیژنه)، اما آنمی خفیف تا سودوآنمی دارد. Hb و هماتوکریت پایین‌تر از حد نرمال است.</span></li>
+          <li><span class="li-content"><strong>درمان:</strong> به درمان اختصاصی نیاز ندارد و سیر خوش‌خیم دارد.</span></li>
+        </ul>
+      </div>
+
+      <div class="mini-card mc-purple">
+        <h5>۲. هموگلوبین یاکیما (Hb Yakima) - تمایل بالا به اکسیژن</h5>
+        <ul class="list-styled purple">
+          <li><span class="li-content"><strong>مکانیسم:</strong> Hb اکسیژن را محکم نگه داشته و به بافت رها نمی‌کند ➔ هایپوکسی بافتی شدیدی ایجاد می‌شود.</span></li>
+          <li><span class="li-content"><strong>پاسخ کلیه:</strong> ترشح اریتروپوئیتین (EPO) افزایش می‌یابد.</span></li>
+          <li><span class="li-content"><strong>تست P<sub>50</sub>:</strong> به شدت <strong class="em">کاهش</strong> می‌یابد.</span></li>
+          <li><span class="li-content"><strong>تظاهرات بالینی:</strong> اریتروسیتوز ثانویه، پرخونی، چهره گلگون (Plethora)، سردرد و سرگیجه.</span></li>
+          <li><span class="li-content"><strong>درمان:</strong> انجام <strong>فلبوتومی (Phlebotomy / فصد خون)</strong> منظم.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <h4 style="margin-top: 20px;">ج) هموگلوبین‌های ناپایدار (Unstable Hemoglobins)</h4>
+    <p>کاهش حل‌پذیری اسیدهای آمینه سبب اکسیداسیون و رسوب هموگلوبین در غشای RBC به صورت <strong>اجسام هاینز (Heinz Bodies)</strong> می‌شود.</p>
+    <div class="infobox ib-purple">
+      <span class="ib-icon">🔬</span>
+      <div>
+        • <strong>تشخیص اجسام هاینز:</strong> نیاز به رنگ‌آمیزی ویژه با <strong>کریستال ویوله (Crystal Violet)</strong> روی اسمیر خون محیطی دارد.<br/>
+        • <strong>تست‌های تشخیصی پایداری:</strong> تست رسوب ایزوپروپانول یا تست پایداری در برابر حرارت (۵۰ درجه سانتی‌گراد). الکتروفورز معمولاً نرمال است و نیاز به آنالیز مستقیم ژنی دارد.<br/>
+        • <strong>تظاهرات و درمان:</strong> آنمی همولیتیک غیرایمیون، زردی، اسپلنومگالی و سنگ صفراوی. اصلی‌ترین درمان: <strong>اسپلنکتومی (Splenectomy)</strong>.
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 8 -->
+  <div id="sec8" class="section-header sh-pink">
+    <div class="icon">🧪</div>
+    <div>۸. مت‌هموگلوبینمی (Methemoglobinemia) ارثی و اکتسابی</div>
+  </div>
+
+  <div class="subsection sub-pink">
+    <p>در مت‌هموگلوبینمی، آهن هموگلوبین از حالت احیا (Fe<sup>2+</sup>) به حالت اکسید شده <strong>فریک (Fe<sup>3+</sup>)</strong> تبدیل می‌شود. Fe<sup>3+</sup> توانایی اتصال به اکسیژن را ندارد و تمایل سایر هم‌های مجاور را نیز تغییر داده و سبب هایپوکسی شدید بافتی می‌گردد.</p>
+
+    <div class="grid2">
+      <div class="mini-card mc-blue">
+        <h5>🧬 فرم ارثی (Hereditary - Hb Iwata)</h5>
+        <p>جهش ژنتیکی مادرزادی در ساختار گلوبین که تثبیت‌کننده حالت فریک (Fe<sup>3+</sup>) است.</p>
+      </div>
+
+      <div class="mini-card mc-red">
+        <h5>💊 فرم اکتسابی (Acquired)</h5>
+        <p>به دنبال مسمومیت دارویی، مصرف نیترات‌ها، داروهای بیهوشی موضعی (لیدوکائین/بنزوکائین) یا داروهای قلبی رخ می‌دهد.</p>
+      </div>
+    </div>
+
+    <div class="infobox ib-red">
+      <span class="ib-icon">🩸</span>
+      <div>
+        <strong>ویژگی‌های بالینی و آزمایشگاهی مت‌هموگلوبینمی:</strong><br/>
+        • <strong>رنگ خون:</strong> خون بیمار به رنگ <strong>قهوه‌ای-آبی (شکلاتی / Chocolate-brown)</strong> درآمده که حتی با اکسیژن تغییر رنگ نمی‌دهد.<br/>
+        • <strong>تست‌های گازهای خونی (ABG vs Pulse Oximetry):</strong> در ABG میزان اکسیژن محلول (PaO<sub>2</sub>) نرمال (حدود ۹۰٪) گزارش می‌شود، اما اشباع اکسیژن هموگلوبین (SaO<sub>2</sub>) پایین است و پالس‌اکسی‌متر عدد پایین نشان می‌دهد.<br/>
+        • <strong>سطوح بالای ۵۰ تا ۶۰ درصد:</strong> مرگ‌ومیر بسیار بالا دارد.
+      </div>
+    </div>
+
+    <h4 style="margin-top: 15px;">پروتکل درمانی مت‌هموگلوبینمی</h4>
+    <ul class="list-styled red">
+      <li><span class="li-content"><strong>درمان اصلی (خط اول):</strong> تزریق وریدی یا خوراکی <strong>متیلن بلو (Methylene Blue)</strong>.</span></li>
+      <li><span class="li-content"><strong>درمان کمکی:</strong> تجویز دوزهای بالای <strong>ویتامین C (اسید اسکوربیک)</strong> برای اسیدی کردن و احیای آهن.</span></li>
+      <li><span class="li-content">قطع کامل داروی عامل مسمومیت.</span></li>
+    </ul>
+  </div>
+
+  <!-- SECTION 9 -->
+  <div id="sec9" class="section-header sh-brown">
+    <div class="icon">🔬</div>
+    <div>۹. سندروم‌های آلفا-تالاسمی و واریانت‌های خاص (Hb Lepore & Hb E)</div>
+  </div>
+
+  <div class="subsection sub-brown">
+    <h4>الف) طبقه‌بندی آلفا-تالاسمی (Alpha-Thalassemia)</h4>
+    <p>انسان دارای ۴ جایگاه ژنی برای آلفا-گلوبین است (<span class="formula-tag">αα/αα</span>). بر اساس تعداد ژن‌های حذف‌شده طبقه‌بندی می‌شود:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>تعداد ژن حذف‌شده</th>
+            <th>ژنوتایپ</th>
+            <th>نام سندروم</th>
+            <th>تظاهرات بالینی و آزمایشگاهی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>۱ ژن حذف شده</td>
+            <td><span class="formula-tag">-α / αα</span></td>
+            <td><strong>آلفا-تالاسمی خاموش (Silent Carrier)</strong></td>
+            <td>کاملاً بدون علامت؛ آزمایش CBC و الکتروفورز کاملاً نرمال. کشف اتفاقی در بررسی ژنتیکی.</td>
+          </tr>
+          <tr>
+            <td>۲ ژن حذف شده</td>
+            <td><span class="formula-tag">-- / αα</span> (Cis)<br/><span class="formula-tag">-α / -α</span> (Trans)</td>
+            <td><strong>آلفا-تالاسمی تریت (Trait)</strong></td>
+            <td>آنمی میکروسیتیک خفیف با MCV پایین؛ شباهت کامل به بتا-تالاسمی مینور. الکتروفورز نرمال.</td>
+          </tr>
+          <tr>
+            <td>۳ ژن حذف شده</td>
+            <td><span class="formula-tag">-- / -α</span></td>
+            <td><strong>هموگلوبین H (HbH Disease)</strong></td>
+            <td>تجمع زنجیره‌های بتا جفت‌نشده بصورت تترامرهای β<sub>4</sub>. علائم شبیه بتا-تالاسمی اینترمدیا. نیاز به تزریق خون متناوب.</td>
+          </tr>
+          <tr>
+            <td>۴ ژن حذف شده</td>
+            <td><span class="formula-tag">-- / --</span></td>
+            <td><strong>هیدروپس فتالیس (Hydrops Fetalis)</strong></td>
+            <td>تجمع زنجیره‌های گاما بصورت تترامرهای γ<sub>4</sub> (<strong>Hb Barts</strong>). غیرقابل زیست؛ فوت جنین در ۶-۷ ماهگی (IUFD) یا بلافاصله پس از تولد.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>قانون طلایی تشخیصی آلفا-تالاسمی:</strong> الکتروفورز هموگلوبین در حاملین آلفا-تالاسمی (۱ یا ۲ ژن حذف شده) <strong>کاملاً نرمال</strong> است. تنها راه افتراق قطعی آلفا-تالاسمی از بتا-تالاسمی، بررسی ژنتیکی DNA است.
+      </div>
+    </div>
+
+    <h4 style="margin-top: 25px;">ب) واریانت‌های خاص هموگلوبین</h4>
+    <div class="grid2">
+      <div class="mini-card mc-brown">
+        <h5>۱. هموگلوبین لپور (Hb Lepore - <span class="formula-tag">α<sub>2</sub>(δβ)<sub>2</sub></span>)</h5>
+        <p>ناشی از کراسینگ‌اور نامتعادل و نوترکیبی ژن دلتا و بتا. ابتدای ژن دلتا به انتهای ژن بتا متصل می‌شود. علائم خفیف شبیه تالاسمی مینور دارد. اما ازدواج دو فرد مبتلا به Hb Lepore ریسک علائم شبیه ماژور در فرزندان را بالا می‌برد.</p>
+      </div>
+
+      <div class="mini-card mc-orange">
+        <h5>۲. هموگلوبین E (HbE - <span class="formula-tag">α<sub>2</sub>β<sub>2</sub><sup>26 Glu→Lys</sup></span>)</h5>
+        <p>جایگزینی لیزین به جای گلوتامین در موقعیت ۲۶ زنجیره بتا. ناپایداری خفیف دارد. علائم فرد شبیه بتا-تالاسمی مینور است. اما اگر با بتا-تالاسمی ترکیب شود، سندروم شدید ایجاد می‌کند.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 10 -->
+  <div id="sec10" class="section-header sh-cyan">
+    <div class="icon">📈</div>
+    <div>۱۰. HPFH، هموگلوبینوپاتی‌های اکتسابی و پایش بار اضافی آهن (Hemosiderosis)</div>
+  </div>
+
+  <div class="subsection sub-cyan">
+    <h4>الف) تداوم ارثی هموگلوبین جنینی (HPFH)</h4>
+    <p>در افراد مبتلا به <span class="tag tag-teal">HPFH</span>، هموگلوبین جنینی (HbF) به صورت دائمی در دوران بزرگسالی بالا می‌ماند (حدود <strong>۷۰٪ تا ۱۰۰٪</strong> در الکتروفورز)، در حالی که سطح HbA صفر است. این افراد <strong>کاملاً بدون علامت</strong> هستند، هیچ مشکل بالینی ندارند و نیاز به درمان ندارند (کشف اتفاقی در چک‌آپ‌ها).</p>
+
+    <h4 style="margin-top: 20px;">ب) هموگلوبینوپاتی‌های اکتسابی در بیماری‌ها</h4>
+    <ul class="list-styled cyan">
+      <li><span class="li-content"><strong>مسمومیت با مونوکسید کربن (CO):</strong> تشکیل کربوکسی‌هموگلوبین (۱۰ تا ۱۵ درصد در افراد سیگاری و مقادیر بالاتر در مسمومیت حاد).</span></li>
+      <li><span class="li-content"><strong>اختلالات خونی بدخیم:</strong> در بیماران مبتلا به سندرم میلودیسپلاستیک (MDS)، لوکمی AML M6 و اختلالات میلوپرولیفراتیو، سطح HbF بالا رفته و فرم‌های خفیف HbH ایجاد می‌شود.</span></li>
+    </ul>
+
+    <h4 style="margin-top: 25px;">ج) هموسیدروز و مدیریت بار اضافی آهن (Iron Overload)</h4>
+    <p>هر کیسه تزریق خون (Packed RBC) حدود <strong>250 to 300 mg آهن</strong> وارد بدن بیمار می‌کند. از آنجایی که بدن راه دفع فعال برای آهن ندارد، تزریق مداوم (بیش از ۱۰۰ واحد در طول زندگی) منجر به رسوب آهن در بافت‌ها می‌شود:</p>
+
+    <div class="grid2">
+      <div class="mini-card mc-red">
+        <h5>☠️ عوارض رسوب آهن در ارگان‌های هدف</h5>
+        <ul class="list-styled red">
+          <li><span class="li-content"><strong>غده هیپوفیز:</strong> اختلالات رشدی و هایپوگنادیسم (Hypogonadism).</span></li>
+          <li><span class="li-content"><strong>قلب:</strong> کاردیومیوپاتی، آریتمی و نارسایی قلبی (علت اصلی مرگ).</span></li>
+          <li><span class="li-content"><strong>کبد:</strong> سیروز کبدی و نارسایی کبد.</span></li>
+          <li><span class="li-content"><strong>پانکراس:</strong> دیابت شیرین.</span></li>
+        </ul>
+      </div>
+
+      <div class="mini-card mc-teal">
+        <h5>🖥️ پایش سالیانه بار آهن</h5>
+        <p>جهت ارزیابی دقیق ذخایر آهن بافتی در بیماران تالاسمی ماژور، انجام <strong>MRI T2*</strong> سالیانه کبد و قلب ضروری است تا دوز داروهای شلاتور تنظیم گردد.</p>
+      </div>
+    </div>
+
+    <h4 style="margin-top: 20px;">د) داروهای شلاتور آهن (Iron Chelators)</h4>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نام دارویی</th>
+            <th>نام تجاری</th>
+            <th>روش مصرف</th>
+            <th>عوارض جانبی مهم و نکات پایش</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Deferoxamine</strong></td>
+            <td>Desferal</td>
+            <td>تزریق زیرجلدی/وریدی با پمپ (۳ تا ۴ ویال در روز)</td>
+            <td><strong class="em">عوارض پوستی، کاتاراکت چشم و کری (Deafness / سمیت گوش و چشم).</strong> نیاز به پایش بینایی و شنوایی.</td>
+          </tr>
+          <tr>
+            <td><strong>Deferasirox</strong></td>
+            <td>Exjade / Nanojad</td>
+            <td>قرص خوراکی روزانه</td>
+            <td><strong class="em2">افزایش آنزیم‌های کبدی (LFT) و افزایش کراتینین سرم.</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Deferiprone</strong></td>
+            <td>L1</td>
+            <td>خوراکی</td>
+            <td>خطر نوتروپنی و آگرانولوسیتوز (نیاز به CBC هفتگی).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="infobox ib-green">
+      <span class="ib-icon">✂️</span>
+      <div>
+        <strong>اندیکاسیون اسپلنکتومی در تالاسمی ماژور:</strong> اگر میزان نیاز بیمار به تزریق خون (Packed RBC) در طول یک سال نسبت به سال قبل <strong>حدود ۵۰٪ افزایش یابد</strong> و بیمار دچار اسپلنومگالی باشد، اسپلنکتومی جهت کاهش تخریب گلبول‌ها اندیکاسیون دارد.
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <p>درسنامه تعاملی هموگلوبینوپاتی‌ها | بر اساس تدریس دکتر علی فراهت</p>
+  </div>
+
+</div> <!-- END MAIN -->
+
+<!-- ===== نوار شناور ابزار چند پلتفرمی ===== -->
+<div id="highlight-panel">
+  <span>🖍️ ابزار مطالعه:</span>
+  <button class="hl-btn hl-btn-yellow" onclick="applyColorHighlight('#fff59d')" title="زرد"></button>
+  <button class="hl-btn hl-btn-green" onclick="applyColorHighlight('#c8e6c9')" title="سبز"></button>
+  <button class="hl-btn hl-btn-blue" onclick="applyColorHighlight('#bbdefb')" title="آبی"></button>
+  <button class="hl-btn hl-btn-pink" onclick="applyColorHighlight('#f8bbd0')" title="صورتی"></button>
+  <button class="panel-action-btn" onclick="addNoteAtSelection()">📝 یادداشت</button>
+  <button class="panel-action-btn" onclick="viewAllNotes()">🔍 لیست یادداشت‌ها</button>
+  <button class="panel-action-btn panel-action-btn-red" onclick="clearSelectedHighlight()">❌ پاک‌کردن</button>
+  <button class="panel-action-btn" style="background:#2e7d32;" onclick="exportModifiedHTML()">📥 خروجی گرفتن از فایل</button>
+</div>
+
+<!-- پنجره مودال ثبت/ویرایش یادداشت -->
+<div class="modal-overlay" id="note-edit-modal">
+  <div class="modal-card">
+    <h4 id="modal-title">ثبت یادداشت جدید در این محل</h4>
+    <textarea class="modal-textarea" id="modal-note-input" placeholder="نکته مهم کلاسی خود را جهت مرور سریع بنویسید..."></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary" onclick="saveNoteChanges()">💾 ذخیره تغییرات</button>
+      <button class="btn btn-danger" id="btn-delete-note" onclick="deleteActiveNote()">❌ حذف یادداشت</button>
+      <button class="btn btn-secondary" onclick="closeNoteModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- پنجره مودال لیست همه‌ی یادداشت‌ها -->
+<div class="modal-overlay" id="all-notes-modal">
+  <div class="modal-card" style="max-height: 80%; overflow-y: auto; max-width: 600px;">
+    <h4>📋 تمام یادداشت‌های ثبت‌شده شما</h4>
+    <div id="all-notes-list" style="margin-bottom: 20px;">
+      <!-- لیست پویا به صورت خودکار پر خواهد شد -->
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeAllNotesModal()">بستن پنجره</button>
+    </div>
+  </div>
+</div>
+
+<!-- منطق کدهای جاوا اسکریپت (iOS-Safe و پایدار) -->
+<script>
+  const storageStateKey = "hemoglobinopathies_session4_interactive_state";
+  let savedRange = null; 
+  let activeMarker = null;
+
+  document.addEventListener("DOMContentLoaded", () => {
+    loadPageState();
+  });
+
+  function savePageState() {
+    const mainHTML = document.querySelector('.main').innerHTML;
+    localStorage.setItem(storageStateKey, mainHTML);
+  }
+
+  function loadPageState() {
+    const savedHTML = localStorage.getItem(storageStateKey);
+    if (savedHTML) {
+      document.querySelector('.main').innerHTML = savedHTML;
+    }
+  }
+
+  function applyColorHighlight(colorHex) {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا متنی از جزوه را با ماوس یا لمس طولانی انتخاب کنید.");
+      return;
+    }
+
+    const main = document.querySelector('.main');
+    const originalEditable = main.contentEditable;
+    
+    main.contentEditable = "true";
+    
+    try {
+      document.execCommand("styleWithCSS", false, true);
+      document.execCommand("backColor", false, colorHex);
+    } catch (e) {
+      console.error("خطای هایلایت:", e);
+    }
+    
+    main.contentEditable = originalEditable;
+    selection.removeAllRanges();
+    savePageState();
+  }
+
+  function clearSelectedHighlight() {
+    applyColorHighlight('transparent');
+  }
+
+  function addNoteAtSelection() {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا بخشی از متن را با کشیدن انگشت یا ماوس انتخاب کنید تا یادداشت به آنجا متصل شود.");
+      return;
+    }
+
+    savedRange = selection.getRangeAt(0).cloneRange();
+    
+    activeMarker = null; 
+    document.getElementById("modal-title").innerText = "ثبت یادداشت جدید در این محل";
+    document.getElementById("modal-note-input").value = "";
+    document.getElementById("btn-delete-note").style.display = "none";
+    document.getElementById("note-edit-modal").style.display = "flex";
+  }
+
+  function saveNoteChanges() {
+    const text = document.getElementById("modal-note-input").value.trim();
+    if (!text) {
+      alert("لطفاً متن یادداشت را وارد کنید.");
+      return;
+    }
+
+    if (activeMarker === null) {
+      if (savedRange) {
+        const marker = document.createElement("span");
+        marker.className = "note-marker";
+        marker.setAttribute("data-note", text);
+        marker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+        marker.contentEditable = "false";
+        
+        try {
+          savedRange.collapse(false);
+          savedRange.insertNode(marker);
+        } catch (e) {
+          console.error("Error inserting marker:", e);
+          alert("امکان درج یادداشت در این بخش به دلیل تداخل تگ‌ها وجود ندارد. لطفا متن ساده‌تری را انتخاب کنید.");
+        }
+        savedRange = null;
+      } else {
+        alert("محدوده متن انتخاب شده معتبر نیست. لطفاً مجدداً متن را انتخاب کنید.");
+        return;
+      }
+    } else {
+      activeMarker.setAttribute("data-note", text);
+      activeMarker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+    }
+
+    closeNoteModal();
+    savePageState();
+  }
+
+  function deleteActiveNote() {
+    if (activeMarker && confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      activeMarker.remove();
+      closeNoteModal();
+      savePageState();
+    }
+  }
+
+  function closeNoteModal() {
+    document.getElementById("note-edit-modal").style.display = "none";
+    activeMarker = null;
+    savedRange = null;
+  }
+
+  document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("note-marker")) {
+      activeMarker = e.target;
+      const savedText = activeMarker.getAttribute("data-note") || "";
+      document.getElementById("modal-title").innerText = "مشاهده و ویرایش یادداشت";
+      document.getElementById("modal-note-input").value = savedText;
+      document.getElementById("btn-delete-note").style.display = "inline-block";
+      document.getElementById("note-edit-modal").style.display = "flex";
+    }
+  });
+
+  function viewAllNotes() {
+    const markers = document.querySelectorAll(".note-marker");
+    const listContainer = document.getElementById("all-notes-list");
+    listContainer.innerHTML = "";
+
+    if (markers.length === 0) {
+      listContainer.innerHTML = '<p style="text-align:center; color:var(--muted); font-size:14px; padding:20px 0;">هیچ یادداشتی در کل متن ثبت نشده است.</p>';
+      document.getElementById("all-notes-modal").style.display = "flex";
+      return;
+    }
+
+    markers.forEach((marker, index) => {
+      const noteText = marker.getAttribute("data-note") || "";
+      const context = marker.previousSibling ? marker.previousSibling.textContent.slice(-35) : "...";
+      
+      const card = document.createElement("div");
+      card.className = "mini-card mc-blue";
+      card.style.marginBottom = "12px";
+      card.innerHTML = `
+        <div style="font-size:11px; color:var(--muted); margin-bottom:5px;">یادداشت شماره ${index + 1} (متن مجاور: "...${escapeHTML(context)}")</div>
+        <div style="font-weight:bold; font-size:14px; line-height:1.6; white-space:pre-wrap; color:var(--text);">${escapeHTML(noteText)}</div>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <button onclick="scrollToMarker(${index})" class="tag tag-blue" style="border:none; cursor:pointer; padding:4px 10px;">🔍 پرش به محل یادداشت</button>
+          <button onclick="deleteMarkerFromList(${index})" class="tag tag-red" style="border:none; cursor:pointer; padding:4px 10px;">❌ حذف</button>
+        </div>
+      `;
+      listContainer.appendChild(card);
+    });
+
+    document.getElementById("all-notes-modal").style.display = "flex";
+  }
+
+  window.scrollToMarker = function(index) {
+    const markers = document.querySelectorAll(".note-marker");
+    if (markers[index]) {
+      closeAllNotesModal();
+      markers[index].scrollIntoView({ behavior: "smooth", block: "center" });
+      
+      const originalBg = markers[index].style.backgroundColor;
+      markers[index].style.backgroundColor = "#ff5252";
+      markers[index].style.transform = "scale(1.4)";
+      
+      setTimeout(() => {
+        markers[index].style.backgroundColor = originalBg;
+        markers[index].style.transform = "scale(1)";
+      }, 1500);
+    }
+  };
+
+  window.deleteMarkerFromList = function(index) {
+    if (confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      const markers = document.querySelectorAll(".note-marker");
+      if (markers[index]) {
+        markers[index].remove();
+        savePageState();
+        viewAllNotes(); 
+      }
+    }
+  };
+
+  function exportModifiedHTML() {
+    const docClone = document.cloneNode(true);
+    const currentMainHTML = document.querySelector('.main').innerHTML;
+    docClone.querySelector('.main').innerHTML = currentMainHTML;
+    
+    const htmlString = '<!DOCTYPE html>\n' + docClone.documentElement.outerHTML;
+    
+    const blob = new Blob([htmlString], { type: "text/html;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "hemoglobinopathies_session4_interactive_output.html";
+    link.click();
+  }
+
+  function closeAllNotesModal() {
+    document.getElementById("all-notes-modal").style.display = "none";
+  }
+
+  function escapeHTML(str) {
+    return str.replace(/[&<>'"]/g, 
+      tag => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        "'": '&#39;',
+        '"': '&quot;'
+      }[tag] || tag)
+    );
+  }
+</script>
+
+</body>
+</html>
